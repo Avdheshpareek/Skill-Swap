@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSwap Sign Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-auth-mode="signup">
+    <div class="auth-page-shell">
+      <section class="auth-page-card">
+        <p class="eyebrow">SkillSwap</p>
+        <h1 class="auth-page-title">Sign Up</h1>
+        <p class="hero-text compact-copy">Create your account on this page, then we will take you back to the marketplace.</p>
+
+        <div class="panel-header auth-page-actions">
+          <a class="auth-action-button" href="./login.html">LOG IN</a>
+          <a class="auth-action-button active" href="./signup.html">SIGN UP</a>
+          <a class="auth-action-button logout-action-button" href="./index.html">HOME</a>
+        </div>
+
+        <form id="auth-form" class="auth-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Aarav Sharma" required />
+          </label>
+          <label>
+            Register As
+            <select name="role" required>
+              <option value="skill_provider">Skill Provider</option>
+              <option value="customer">Customer</option>
+            </select>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <div class="password-field">
+              <input type="password" name="password" placeholder="At least 6 characters" required />
+              <button type="button" class="password-toggle" data-toggle-password>Show</button>
+            </div>
+          </label>
+          <button type="submit" class="primary-button">Create Account</button>
+        </form>
+
+        <div class="status-banner" id="auth-message">Choose your role and complete the form to create an account.</div>
+      </section>
+    </div>
+
+    <script src="./auth.js"></script>
+  </body>
+</html>

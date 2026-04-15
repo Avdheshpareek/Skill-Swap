@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSwap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div>
+            <p class="eyebrow">SkillSwap</p>
+            <h1>Trade expertise, not just hours.</h1>
+          </div>
+          <div class="topbar-actions">
+            <div class="session-pill hidden" id="session-pill"></div>
+            <a class="auth-action-button topbar-auth-button" id="show-login-button" href="./login.html">LOG IN</a>
+            <a class="auth-action-button topbar-auth-button" id="show-register-button" href="./signup.html">SIGN UP</a>
+            <a class="auth-action-button topbar-auth-button hidden" id="show-cart-button" href="./cart.html">CART</a>
+            <a class="auth-action-button topbar-auth-button hidden" id="show-orders-button" href="./orders.html">MY ORDERS</a>
+            <a class="auth-action-button topbar-auth-button hidden" id="show-provider-orders-button" href="./provider-orders.html">RECEIVED ORDERS</a>
+            <a id="logout-button" class="auth-action-button logout-action-button hidden" href="./logout.html">LOGOUT</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <p class="hero-kicker">SkillSwap</p>
+            <p class="hero-text">
+            A site where you can offer your skills for sale, and buy skills from others. Whether you want to learn a new programming language, get help with design, or find a mentor for your career, SkillSwap connects you with people who can teach you. Create your own listings to share your expertise, or browse the marketplace to find the perfect skill to learn. With SkillSwap, you can trade knowledge and grow together.
+            </p>
+
+            <div class="stats">
+              <article class="stat-card">
+                <span>Total Listings</span>
+                <strong id="stat-total">0</strong>
+              </article>
+              <article class="stat-card">
+                <span>Average Price</span>
+                <strong id="stat-average">$0</strong>
+              </article>
+              <article class="stat-card" id="stat-mine-card">
+                <span>Your Listings</span>
+                <strong id="stat-mine">0</strong>
+              </article>
+            </div>
+          </section>
+        </div>
+      </header>
+
+      <main class="content-grid" id="content-grid">
+        <section class="composer-card" id="composer-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Create Listing</p>
+              <h2>Offer a skill</h2>
+            </div>
+            <span class="helper-text" id="form-mode">Login to create a listing</span>
+          </div>
+
+          <form id="skill-form" class="skill-form">
+            <label>
+              Skill Title
+              <input type="text" name="title" placeholder="React mentoring" required />
+            </label>
+            <label>
+              Description
+              <textarea
+                name="description"
+                rows="5"
+                placeholder="Tell people what you teach, what they get, and why it is valuable."
+                required
+              ></textarea>
+            </label>
+            <label>
+              Price
+              <input type="number" name="price" min="0" step="0.01" placeholder="49" required />
+            </label>
+            <label>
+              Contact email
+              <input type="email" name="contactEmail" placeholder="provider@example.com" required />
+            </label>
+            <label>
+              Contact phone
+              <input type="tel" name="contactPhone" placeholder="Your mobile or WhatsApp number" required />
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="primary-button" id="skill-submit">Publish Skill</button>
+              <button type="button" class="ghost-button hidden" id="cancel-edit">Cancel Edit</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="marketplace-card" id="marketplace-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Marketplace</p>
+              <h2>Available Skills</h2>
+            </div>
+            <label class="search-field">
+              <span>Search</span>
+              <input id="search-input" type="search" placeholder="Design, coding, interview prep..." />
+            </label>
+          </div>
+
+          <div class="status-banner" id="status-banner">Choose Log In or Sign Up to access your account.</div>
+          <div id="skill-list" class="skill-list"></div>
+        </section>
+      </main>
+
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

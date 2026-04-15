@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSwap Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-auth-mode="login">
+    <div class="auth-page-shell">
+      <section class="auth-page-card">
+        <p class="eyebrow">SkillSwap</p>
+        <h1 class="auth-page-title">Log In</h1>
+        <p class="hero-text compact-copy">Sign in on this page, then you will return to the marketplace dashboard.</p>
+
+        <div class="panel-header auth-page-actions">
+          <a class="auth-action-button active" href="./login.html">LOG IN</a>
+          <a class="auth-action-button" href="./signup.html">SIGN UP</a>
+          <a class="auth-action-button logout-action-button" href="./index.html">HOME</a>
+        </div>
+
+        <form id="auth-form" class="auth-form">
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <div class="password-field">
+              <input type="password" name="password" placeholder="Minimum 6 characters" required />
+              <button type="button" class="password-toggle" data-toggle-password>Show</button>
+            </div>
+          </label>
+          <button type="submit" class="primary-button">Log In</button>
+        </form>
+
+        <div class="status-banner" id="auth-message">Enter your details to continue.</div>
+      </section>
+    </div>
+
+    <script src="./auth.js"></script>
+  </body>
+</html>

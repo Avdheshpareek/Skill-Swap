@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillSwap Orders</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="auth-page-shell cart-page-shell">
+      <section class="auth-page-card">
+        <p class="eyebrow">SkillSwap</p>
+        <h1 class="auth-page-title">Your Orders</h1>
+        <p class="hero-text compact-copy">Track every request you placed in one separate panel and remove an order if you no longer need it.</p>
+
+        <div class="panel-header auth-page-actions">
+          <a class="auth-action-button" href="./index.html">HOME</a>
+          <a class="auth-action-button" href="./cart.html">CART</a>
+          <a class="auth-action-button active" href="./orders.html">MY ORDERS</a>
+          <a class="auth-action-button logout-action-button" href="./logout.html">LOGOUT</a>
+        </div>
+
+        <div class="status-banner" id="orders-message">Loading your orders...</div>
+
+        <section class="cart-card standalone-cart-card">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Orders</p>
+              <h2>Your Order Panel</h2>
+            </div>
+            <span class="helper-text" id="orders-count">0 orders</span>
+          </div>
+
+          <div id="orders-list" class="orders-list">
+            <div class="empty-state">You have not placed any orders yet.</div>
+          </div>
+        </section>
+      </section>
+    </div>
+
+    <script src="./orders.js"></script>
+  </body>
+</html>
